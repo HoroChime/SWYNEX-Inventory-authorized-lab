@@ -1,0 +1,2 @@
+asset,owner_synthetic,alert_count,low,medium,high,highest_severity,events,sources,first_seen,last_seen
+LAB-01,Lab Operations (fictional),1,0,1,0,medium,login_failed,lab-gateway,2026-01-03T09:00:00Z,2026-01-03T09:00:00Z

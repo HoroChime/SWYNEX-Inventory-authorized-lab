@@ -1,0 +1,2 @@
+line,alert_id,timestamp,asset,event,severity,source,problems
+2,ALERT-0100,2026-01-03T08:00:00Z,,health_check,low,lab-endpoint,missing asset

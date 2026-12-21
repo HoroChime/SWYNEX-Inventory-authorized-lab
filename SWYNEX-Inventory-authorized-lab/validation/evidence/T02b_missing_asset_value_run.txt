@@ -1,0 +1,3 @@
+Read 2 record(s) from validation/T02b_missing_asset_value.csv
+Accepted: 1 | Rejected: 1 | Assets in inventory: 1
+  REJECTED line 2 (ALERT-0100): missing asset

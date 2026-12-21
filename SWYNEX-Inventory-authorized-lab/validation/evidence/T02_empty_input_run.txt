@@ -1,0 +1,3 @@
+Read 0 record(s) from validation/T02_empty_input.csv
+Accepted: 0 | Rejected: 0 | Assets in inventory: 0
+NOTE: input had no records; empty inventory written (header only).

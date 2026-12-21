@@ -1,0 +1,2 @@
+Read 24 record(s) from input/practice-data.csv
+Accepted: 24 | Rejected: 0 | Assets in inventory: 3

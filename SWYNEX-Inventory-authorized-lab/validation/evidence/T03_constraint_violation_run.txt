@@ -1,0 +1,4 @@
+Read 3 record(s) from validation/T03_constraint_violation.csv
+Accepted: 1 | Rejected: 2 | Assets in inventory: 1
+  REJECTED line 2 (ALERT-0200): severity 'critical' not in low/medium/high
+  REJECTED line 4 (ALERT-0201): duplicate alert_id
